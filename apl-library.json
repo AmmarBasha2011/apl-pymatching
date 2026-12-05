@@ -1,0 +1,20 @@
+{
+  "name": "pymatching",
+  "package": "PyMatching",
+  "version": "1.0.0",
+  "title": "مكتبة pymatching — مكتبة pymatching للغة APL للغة APL",
+  "description": "مكتبة pymatching للغة APL. كلمات عربية للغة APL تلف حزمة pymatching.",
+  "entry": "pymatching_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PyMatching"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymatching"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymatching"
+}
